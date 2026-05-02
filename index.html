@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORION — Digital Experiences</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+     <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-left">
+      <img src="data:image/jpeg;base64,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" alt="Orion Logo" class="nav-logo" />
+      <span class="nav-brand">ORION</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" data-i18n="nav.home">Home</a></li>
+      <li><a href="#services" data-i18n="nav.services">Services</a></li>
+      <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="es">ES</button>
+      </div>
+     <div class="nav-right">
+  <div class="lang-switcher">
+   
+
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="close-menu" id="closeMenu">&times;</button>
+    <ul>
+      <li><a href="#home" data-i18n="nav.home">Home</a></li>
+      <li><a href="#services" data-i18n="nav.services">Services</a></li>
+      <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="mobile-auth">
+      <button class="btn-outline" id="mobileLogin" data-i18n="nav.login">Login</button>
+      <button class="btn-primary" id="mobileSignup" data-i18n="nav.signup">Sign Up</button>
+    </div>
+    <div class="lang-switcher">
+      <button class="lang-btn active" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="fr">FR</button>
+      <button class="lang-btn" data-lang="es">ES</button>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <div class="hero-badge" data-i18n="hero.badge">Digital Studio</div>
+      <h1 class="hero-title">
+        <span data-i18n="hero.title1">Ideas into</span><br>
+        <em data-i18n="hero.title2">Digital Experiences</em>
+      </h1>
+      <p class="hero-sub" data-i18n="hero.sub">We build fast, elegant websites designed to convert. Every project crafted with precision — minimalist design meets modern technology.</p>
+      <div class="hero-cta">
+        <button class="btn-primary btn-lg" id="heroRequest" data-i18n="hero.cta1">Start a Project</button>
+        <button class="btn-ghost btn-lg" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})" data-i18n="hero.cta2">Our Services</button>
+      </div>
+    </div>
+    <div class="hero-logo-wrap">
+      <img src="data:image/jpeg;base64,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" alt="Orion" class="hero-logo" />
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat"><span class="stat-num">50+</span><span class="stat-label" data-i18n="stats.projects">Projects Delivered</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">100%</span><span class="stat-label" data-i18n="stats.custom">Custom Design</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">48h</span><span class="stat-label" data-i18n="stats.delivery">Fast Delivery</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">24/7</span><span class="stat-label" data-i18n="stats.support">Support</span></div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="services.tag">What We Do</span>
+      <h2 data-i18n="services.title">Our Services</h2>
+      <p data-i18n="services.sub">Precision-crafted digital solutions for forward-thinking brands.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" data-delay="0">
+        <div class="service-icon">◈</div>
+        <h3 data-i18n="services.s1.title">Web Design</h3>
+        <p data-i18n="services.s1.desc">Pixel-perfect interfaces that captivate and convert. Minimalist aesthetics with maximum impact.</p>
+        <button class="btn-card" id="reqDesign" data-i18n="services.request">Request Service</button>
+      </div>
+      <div class="service-card" data-delay="1">
+        <div class="service-icon">⟡</div>
+        <h3 data-i18n="services.s2.title">Development</h3>
+        <p data-i18n="services.s2.desc">Fast, scalable, modern code. We build with the latest technologies for performance-first results.</p>
+        <button class="btn-card" id="reqDev" data-i18n="services.request">Request Service</button>
+      </div>
+      <div class="service-card" data-delay="2">
+        <div class="service-icon">⬡</div>
+        <h3 data-i18n="services.s3.title">Brand Identity</h3>
+        <p data-i18n="services.s3.desc">From logo to full visual system. We shape identities that leave a lasting impression.</p>
+        <button class="btn-card" id="reqBrand" data-i18n="services.request">Request Service</button>
+      </div>
+      <div class="service-card" data-delay="3">
+        <div class="service-icon">⌬</div>
+        <h3 data-i18n="services.s4.title">E-Commerce</h3>
+        <p data-i18n="services.s4.desc">Stores that sell. Optimized flows, smooth UX and conversion-driven design to grow your revenue.</p>
+        <button class="btn-card" id="reqEcom" data-i18n="services.request">Request Service</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-logo-col">
+        <img src="data:image/jpeg;base64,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" alt="Orion Logo" class="about-logo" />
+        <div class="about-ring"></div>
+      </div>
+      <div class="about-text-col">
+        <span class="section-tag" data-i18n="about.tag">Our Story</span>
+        <h2 data-i18n="about.title">Crafted with Precision</h2>
+        <p data-i18n="about.p1">Orion turns your ideas into unique digital experiences. We believe every brand deserves a presence that is as powerful as it is beautiful.</p>
+        <p data-i18n="about.p2">We combine minimalist design with modern technologies to deliver websites that don't just look good — they perform. Fast load times, clean code, and elegant interfaces that convert visitors into clients.</p>
+        <button class="btn-primary" id="aboutCta" data-i18n="about.cta">Work With Us</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / SOCIAL ONLY -->
+<section class="contact" id="contact">
+  <div class="section-header">
+    <span class="section-tag">Get In Touch</span>
+    <h2>Contact Us</h2>
+    <p>Reach out directly through our social platforms.</p>
+  </div>
+
+  <div class="contact-inner" style="justify-content:center;">
+    <div class="contact-socials" style="max-width:400px; width:100%;">
+      
+      <a href="https://www.instagram.com/orio_nstyle/" target="_blank" class="social-link">
+        <span class="social-icon">📸</span>
+        <div>
+          <strong>Instagram</strong>
+          <span>@orio_nstyle</span>
+        </div>
+      </a>
+
+      <a href="https://www.tiktok.com/@orio_nstyle" target="_blank" class="social-link">
+        <span class="social-icon">🎵</span>
+        <div>
+          <strong>TikTok</strong>
+          <span>@orio_nstyle</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="data:image/jpeg;base64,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" alt="Orion" class="footer-logo" />
+        <div>
+          <div class="footer-name">ORION</div>
+          <div class="footer-tagline" data-i18n="footer.tagline">Digital Experiences, Refined.</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/orio_nstyle/" target="_blank" class="footer-social">Instagram</a>
+        <a href="https://www.tiktok.com/@orio_nstyle" target="_blank" class="footer-social">TikTok</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copy">© 2025 Orion. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- SERVICE REQUEST MODAL -->
+  <div class="modal-overlay" id="serviceModal">
+    <div class="modal">
+      <button class="modal-close" id="closeServiceModal">&times;</button>
+      <h2 data-i18n="modal.request.title">Start Your Project</h2>
+      <p data-i18n="modal.request.sub">Choose how you'd like to reach us:</p>
+      <div class="modal-social-btns">
+        <a href="https://www.instagram.com/orio_nstyle/" target="_blank" class="btn-instagram">
+          📸 <span data-i18n="modal.request.ig">Message on Instagram</span>
+        </a>
+        <a href="https://www.tiktok.com/@orio_nstyle" target="_blank" class="btn-tiktok">
+          🎵 <span data-i18n="modal.request.tt">Message on TikTok</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOGIN MODAL -->
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal">
+      <button class="modal-close" id="closeLoginModal">&times;</button>
+      <div class="modal-logo">
+        <img src="data:image/jpeg;base64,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" alt="Orion" />
+      </div>
+      <h2 data-i18n="modal.login.title">Welcome Back</h2>
+      <div class="form-group">
+        <label data-i18n="modal.login.email">Email</label>
+        <input type="email" id="loginEmail" placeholder="you@example.com" />
+      </div>
+      <div class="form-group">
+        <label data-i18n="modal.login.password">Password</label>
+        <input type="password" id="loginPass" placeholder="••••••••" />
+      </div>
+      <button class="btn-primary btn-full" id="doLogin" data-i18n="modal.login.btn">Log In</button>
+      <div class="modal-switch">
+        <span data-i18n="modal.login.noAccount">No account?</span>
+        <button class="link-btn" id="switchToSignup" data-i18n="modal.login.createOne">Create one</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIGNUP MODAL -->
+  <div class="modal-overlay" id="signupModal">
+    <div class="modal">
+      <button class="modal-close" id="closeSignupModal">&times;</button>
+      <div class="modal-logo">
+        <img src="data:image/jpeg;base64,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" alt="Orion" />
+      </div>
+      <h2 data-i18n="modal.signup.title">Create Account</h2>
+      <div class="form-group">
+        <label data-i18n="modal.signup.name">Full Name</label>
+        <input type="text" id="signupName" placeholder="John Doe" />
+      </div>
+      <div class="form-group">
+        <label data-i18n="modal.signup.email">Email</label>
+        <input type="email" id="signupEmail" placeholder="you@example.com" />
+      </div>
+      <div class="form-group">
+        <label data-i18n="modal.signup.password">Password</label>
+        <input type="password" id="signupPass" placeholder="••••••••" />
+      </div>
+      <button class="btn-primary btn-full" id="doSignup" data-i18n="modal.signup.btn">Create Account</button>
+      <div class="modal-switch">
+        <span data-i18n="modal.signup.haveAccount">Already have an account?</span>
+        <button class="link-btn" id="switchToLogin" data-i18n="modal.signup.signIn">Sign in</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</div>
+</body>
+</html>
